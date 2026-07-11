@@ -12,7 +12,7 @@ struct pid_config {
 class PID {
 public:
     PID(const pid_config& config)
-        : config_(config), prev_error_(0.0f), integral_(0.0f) {}
+        : config_(config), prev_error_(0.0f), integral_(0.0f), first_call_(true) {}
 
     void setConfig(const pid_config& config) {
         config_ = config;
@@ -24,4 +24,5 @@ private:
     pid_config config_;
     float prev_error_;
     float integral_;
+    bool first_call_;
 };
