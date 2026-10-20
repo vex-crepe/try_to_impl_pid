@@ -12,7 +12,7 @@ inline void testPID(pid_config cfg) {
     float measurement = 0.0f;  // 角度位置 (rad)
     float velocity = 0.0f;      // 角速度 (rad/s)
     float dt = 0.001f;          // 1ms 仿真步长
-    int steps = 100;           // 1s 总时长
+    int steps = 500;           // 0.5s 总时长 (位置伺服需要更多时间收敛)
 
     // ====== FAULHABER 1516T012SR 真实参数 ======
     // 来源: https://www.faulhaber.com/en/products/series/1516...sr/
